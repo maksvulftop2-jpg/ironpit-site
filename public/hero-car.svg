@@ -1,0 +1,24 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#0B0B0B" />
+  <rect x="0" y="600" width="1200" height="200" fill="#111111" />
+  <path d="M300 600C250 550 180 520 180 460C180 380 240 320 320 320H880C960 320 1020 380 1020 460C1020 520 950 550 900 600H300Z" fill="#1F2937" stroke="#9CA3AF" stroke-width="12" />
+  <path d="M260 600C220 560 210 520 210 480" stroke="#9CA3AF" stroke-width="18" stroke-linecap="round" />
+  <path d="M940 600C980 560 990 520 990 480" stroke="#9CA3AF" stroke-width="18" stroke-linecap="round" />
+  <circle cx="300" cy="600" r="60" fill="#0B0B0B" stroke="#FFFFFF" stroke-width="16" />
+  <circle cx="900" cy="600" r="60" fill="#0B0B0B" stroke="#FFFFFF" stroke-width="16" />
+  <path d="M360 300H840L900 420H300L360 300Z" fill="#111827" />
+  <path d="M340 300L320 420" stroke="#9CA3AF" stroke-width="16" stroke-linecap="round" />
+  <path d="M860 300L880 420" stroke="#9CA3AF" stroke-width="16" stroke-linecap="round" />
+  <rect x="410" y="260" width="380" height="120" rx="40" fill="#111827" />
+  <path d="M470 320H730" stroke="#E11D48" stroke-width="20" stroke-linecap="round" />
+  <path d="M420 380H760" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round" opacity="0.7" />
+  <path d="M320 380H410" stroke="#6B7280" stroke-width="12" stroke-linecap="round" />
+  <path d="M790 380H880" stroke="#6B7280" stroke-width="12" stroke-linecap="round" />
+  <rect x="0" y="0" width="1200" height="120" fill="url(#shadow)" />
+  <defs>
+    <linearGradient id="shadow" x1="600" y1="0" x2="600" y2="120" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#000000" stop-opacity="0.7" />
+      <stop offset="1" stop-color="#000000" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+</svg>
